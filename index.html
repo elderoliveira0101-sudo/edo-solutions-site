@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EDO Solutions</title>
+<meta name="description" content="Aplicativos, edição de vídeos, gestão de telas, maquetes 3D e serviços personalizados para o seu negócio. Atendimento on-line, em Recife.">
+<meta property="og:title" content="EDO Solutions"><meta property="og:description" content="Aplicativos, vídeos, telas, maquetes 3D e serviços personalizados para o seu negócio."><meta property="og:image" content="img/compartilhar.png">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap">
+<style>
+:root{--n:#0A1F5C;--o:#FF6B1A;--l:#DDEBFF;--b:#2B5CE6;--w:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:var(--w);color:var(--n);font:400 17px/1.6 Sora,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,58px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
+p{margin:0;max-width:56ch}a{color:inherit}img,svg,video{display:block;max-width:100%}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:0;border-radius:16px;background:var(--n);color:#fff;font:700 16px/1.2 Sora,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.15)}.btn.o{background:var(--o);color:var(--n)}.btn.w{background:#fff;color:var(--n)}
+.btn svg{width:22px;height:22px;flex:none}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}.dark :focus-visible,.blue :focus-visible{outline-color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+header{position:sticky;top:0;z-index:5;background:var(--w)}
+header .in{display:flex;align-items:center;gap:26px;height:68px}
+header .logo{margin-right:auto}header .logo img{height:44px;width:auto}
+header nav{display:flex;gap:26px}header nav a{font-size:15px;font-weight:600;text-decoration:none;padding:12px 0}header nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:44px;padding:8px 18px;font-size:15px}
+.hero{background:var(--o);overflow:clip}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center;min-height:min(680px,calc(100vh - 68px))}
+.hero .t{padding-block:48px}.hero p{font-size:19px;font-weight:600;margin:22px 0 30px;max-width:34ch}
+.hero .plain{font-weight:700;text-underline-offset:6px;padding:12px 0}
+.hero .in>svg{width:100%;height:auto;align-self:end}
+section{padding-block:clamp(60px,8vw,112px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.lead{margin-top:20px;font-size:18px}
+ul.ok{list-style:none;margin:26px 0 32px;padding:0;display:grid;gap:12px;max-width:52ch}
+ul.ok li{padding-left:34px;position:relative}
+ul.ok li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:7px;background:var(--o)}
+ul.ok li::after{content:"";position:absolute;left:7px;top:7px;width:4px;height:9px;border:solid var(--n);border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
+.light{background:var(--l)}.dark{background:var(--n);color:#fff}.blue{background:var(--b);color:#fff}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,32px);margin-top:44px}
+.vids figure{margin:0}.vids video{width:100%;aspect-ratio:9/16;border-radius:24px;background:#071642;object-fit:cover}
+.vids figcaption{margin-top:14px;font-weight:600;font-size:16px;line-height:1.4}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,88px);align-items:end}
+.mq{position:relative;padding:0;background:#C9DDF5}
+.mq>img{width:100%;height:min(800px,60vw);min-height:640px;object-fit:cover;object-position:62% 60%}
+.mq .over{position:absolute;inset:0}.mq .over .in{height:100%;padding-top:clamp(56px,6vw,88px)}
+.mq .card{max-width:470px}.mq .lead{margin-bottom:26px}
+.tag{position:absolute;right:18px;bottom:18px;background:var(--n);color:#fff;font-size:13px;font-weight:600;padding:6px 14px;border-radius:99px}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tri figure{margin:0;background:var(--w)}.tri img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.tri figcaption{padding:20px clamp(18px,3vw,40px) 34px}.tri p{margin-top:6px;font-size:16px}
+.steps{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.steps li{border-top:6px solid var(--n);padding-top:20px}.steps li:last-child{border-color:var(--o)}.steps p{margin-top:8px;font-size:16px}
+details{border-top:2px solid var(--l)}details:last-child{border-bottom:2px solid var(--l)}
+summary{cursor:pointer;font-weight:700;font-size:18px;line-height:1.35;padding:20px 40px 20px 0;position:relative;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font-size:26px;font-weight:600;color:#C94700}details[open] summary::after{content:"–"}
+details p{padding-bottom:22px}
+form{background:#fff;color:var(--n);border-radius:28px;padding:clamp(22px,3vw,38px);display:grid;gap:18px}
+label{font-weight:700;font-size:15px;display:grid;gap:8px}
+input,select,textarea{width:100%;font:400 16px/1.4 Sora,"Segoe UI",sans-serif;color:var(--n);background:#fff;border:2px solid #A9BEE6;border-radius:14px;padding:13px 14px;min-height:52px}
+form :focus-visible{outline-color:var(--b)!important}
+textarea{min-height:120px;resize:vertical}form small{font-size:14px;line-height:1.5}
+footer{background:var(--n);color:#fff;padding:0 0 40px}footer .in>div{border-top:1px solid #3A4F8F;padding-top:32px;display:flex;flex-wrap:wrap;gap:20px 36px;align-items:center;font-size:15px}
+footer img{height:52px}footer .logo{margin-right:auto}footer a{padding:10px 0;text-underline-offset:5px}
+dialog{width:min(1240px,96vw);height:min(820px,92vh);height:min(820px,92dvh);max-width:none;max-height:none;border:0;border-radius:22px;padding:0;overflow:hidden;background:var(--n)}
+dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#071642cc}
+dialog div{display:flex;justify-content:space-between;align-items:center;color:#fff;padding:8px 10px 8px 20px;font-weight:700;font-size:15px}
+dialog iframe{flex:1;width:100%;border:0;background:var(--l)}
+@media(max-width:960px){header nav{display:none}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+.hero .in,.two,.head{grid-template-columns:minmax(0,1fr)}.hero .in{min-height:0;gap:0}.hero .t{padding-block:40px 8px}
+.hero .btn{width:100%}.two .art{order:2}
+.mq>img{height:380px;min-height:0;object-position:68% 70%}.mq .over{position:static;background:#C9DDF5}.mq .over .in{padding-block:56px 32px}.mq{display:flex;flex-direction:column-reverse}
+.tri{grid-template-columns:minmax(0,1fr)}
+.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;scroll-padding-inline:18px}.vids figure{flex:0 0 68%;scroll-snap-align:start}
+}
+@media(max-width:480px){.steps{grid-template-columns:minmax(0,1fr)}header .in{gap:12px}header .btn{padding:8px 14px}}
+@media(prefers-reduced-motion:no-preference){.fl{animation:f 5s ease-in-out infinite alternate}.fl.b{animation-duration:6.5s;animation-delay:-3s}@keyframes f{to{transform:translateY(-12px)}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm0 18.200c-1.500 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.600-6.100c-.3-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.300-.8.8-1 1.600-1 2.300 0 1.400 1 2.700 1.200 2.900.1.200 2 3.100 4.900 4.300 1.800.8 2.500.8 3.400.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.2-.3-.2-.6-.4z"/></symbol>
+</defs></svg>
+
+<header><div class="in">
+<a class="logo" href="#inicio"><img src="img/logo.svg" alt="EDO Solutions"></a>
+<nav aria-label="Principal"><a href="#aplicativos">Aplicativos</a><a href="#videos">Vídeos</a><a href="#telas">Telas</a><a href="#maquetes">Maquetes 3D</a><a href="#sob-medida">Sob medida</a></nav>
+<a class="btn" href="#contato">Pedir orçamento</a></div></header>
+
+<main>
+<div class="hero" id="inicio"><div class="in">
+<div class="t"><h1>Tecnologia para o seu negócio aparecer e funcionar melhor</h1>
+<p>Aplicativos, vídeos, telas, maquetes 3D e serviços sob medida, em Recife.</p>
+<div class="row"><a class="btn zap" href="#"><svg aria-hidden="true"><use href="#zap"/></svg>Falar no WhatsApp</a><a class="plain" href="#maquetes">Ver uma maquete 3D</a></div></div>
+<svg viewBox="0 0 660 600" role="img" aria-label="Robô da EDO Solutions cercado por um celular, uma tela, um vídeo e um prédio em maquete">
+<circle cx="335" cy="370" r="310" fill="#FF8640"/>
+<g class="fl b"><g transform="translate(28 118) rotate(-7 75 150)"><rect width="156" height="312" rx="28" fill="#0A1F5C"/><rect x="9" y="9" width="138" height="294" rx="20" fill="#fff"/><rect x="54" y="17" width="48" height="10" rx="5" fill="#0A1F5C"/><rect x="20" y="42" width="116" height="42" rx="10" fill="#2B5CE6"/><circle cx="40" cy="63" r="10" fill="#FF6B1A"/><rect x="58" y="54" width="60" height="7" rx="3" fill="#fff"/><rect x="58" y="67" width="38" height="6" rx="3" fill="#DDEBFF"/><rect x="20" y="96" width="34" height="34" rx="9" fill="#FF6B1A"/><rect x="61" y="96" width="34" height="34" rx="9" fill="#DDEBFF"/><rect x="102" y="96" width="34" height="34" rx="9" fill="#0A1F5C"/><path d="M29 113l6 6 11-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="78" cy="113" r="8" fill="none" stroke="#2B5CE6" stroke-width="4"/><path d="M110 108h18M110 117h11" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="20" y="142" width="116" height="92" rx="12" fill="#DDEBFF"/><path d="M36 222v-22M56 222v-38M76 222v-28M96 222v-52" stroke="#2B5CE6" stroke-width="12"/><path d="M117 222v-66" stroke="#FF6B1A" stroke-width="12"/><rect x="20" y="248" width="116" height="34" rx="11" fill="#FF6B1A"/><rect x="50" y="261" width="56" height="8" rx="4" fill="#0A1F5C"/></g></g>
+<g class="fl"><g transform="translate(486 84)"><rect width="150" height="250" rx="12" fill="#0A1F5C"/><rect x="8" y="8" width="134" height="234" rx="6" fill="#2B5CE6"/><circle cx="75" cy="84" r="44" fill="#FF6B1A"/><path d="M50 76h46v16a20 20 0 0 1-20 20h-6a20 20 0 0 1-20-20zM96 82h6a8 8 0 0 1 0 16h-7" fill="#fff" stroke="#fff" stroke-width="0"/><path d="M97 81h5a8 8 0 0 1 0 16h-6" fill="none" stroke="#fff" stroke-width="6"/><path d="M62 68q-5-7 0-13M76 68q-5-7 0-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="75" y="160" text-anchor="middle" font-family="Sora,sans-serif" font-weight="800" font-size="21" fill="#fff">Café novo</text><text x="75" y="182" text-anchor="middle" font-family="Sora,sans-serif" font-weight="600" font-size="14" fill="#fff">ao lado de casa</text><rect x="35" y="202" width="80" height="8" rx="4" fill="#DDEBFF" opacity=".5"/><rect x="35" y="202" width="46" height="8" rx="4" fill="#fff"/></g></g>
+<g transform="translate(186 176) scale(1.02)"><path d="M150 52v40" stroke="#0A1F5C" stroke-width="16"/><circle cx="150" cy="26" r="28" fill="#fff"/><rect x="-4" y="150" width="44" height="84" rx="20" fill="#fff"/><rect x="260" y="150" width="44" height="84" rx="20" fill="#fff"/><rect x="18" y="72" width="264" height="228" rx="74" fill="#0A1F5C"/><rect x="48" y="102" width="204" height="168" rx="50" fill="#fff"/><rect x="92" y="142" width="30" height="50" rx="15" fill="#0A1F5C"/><path d="M176 174Q194 150 212 174M118 218Q150 250 182 218" fill="none" stroke="#0A1F5C" stroke-width="15" stroke-linecap="round"/><path d="M92 298h116v24H92z" fill="#071642"/><path d="M-10 420v-24a76 76 0 0 1 76-76h168a76 76 0 0 1 76 76v24z" fill="#0A1F5C"/><rect x="104" y="350" width="92" height="50" rx="16" fill="#FF6B1A"/><path d="M140 362l24 13-24 13z" fill="#fff"/></g>
+<g transform="translate(18 462)"><rect width="236" height="138" rx="18" fill="#fff"/><path d="M12 30a18 18 0 0 1 18-18h176a18 18 0 0 1 18 18v62H12z" fill="#DDEBFF"/><circle cx="176" cy="38" r="15" fill="#FF6B1A"/><path d="M22 92V62h22v30zm28 0V44h24v48zm30 0V56h20v36zm26 0V38h26v54zm34 0V64h30v28zm36 0V54h20v38z" fill="#2B5CE6"/><path d="M12 110h52v18H12zM70 110h74v18H70z" fill="#0A1F5C"/><path d="M150 110h74v18h-74z" fill="#FF6B1A"/><path d="M104 96v42" stroke="#0A1F5C" stroke-width="4"/><circle cx="104" cy="98" r="7" fill="#0A1F5C"/></g>
+<g transform="translate(478 372)"><path d="M0 206l86 42 88-42-88-40z" fill="#E4570A"/><path d="M22 40l64 30v158l-64-30z" fill="#fff"/><path d="M152 40L86 70v158l66-30z" fill="#C6DBFA"/><path d="M22 40l66-30 64 30-66 30z" fill="#0A1F5C"/><path d="M32 66l18 8v16l-18-8zm28 13l18 8v16l-18-8zM32 98l18 8v16l-18-8zm28 13l18 8v16l-18-8zm-28 19l18 8v16l-18-8zm28 13l18 8v16l-18-8zm-28 19l18 8v16l-18-8z" fill="#2B5CE6"/><path d="M60 175l18 8v40l-18-8z" fill="#FF6B1A"/><path d="M96 87l18-8v16l-18 8zm28-13l18-8v16l-18 8zM96 119l18-8v16l-18 8zm28-13l18-8v16l-18 8zm-28 45l18-8v16l-18 8zm28-13l18-8v16l-18 8zm-28 45l18-8v16l-18 8zm28-13l18-8v16l-18 8z" fill="#0A1F5C"/></g>
+</svg></div></div>
+
+<section class="light" id="aplicativos"><div class="in two">
+<div><h2>Criação de aplicativos</h2><p class="lead">Troque a planilha, o caderno e as mensagens perdidas por um aplicativo feito para a rotina da sua empresa.</p>
+<ul class="ok"><li>Agendamentos, pedidos, cadastros e controles em um só lugar</li><li>Telas simples, pensadas para o celular</li><li>Desenhado a partir do jeito que você já trabalha</li></ul>
+<a class="btn zap" data-s="Criação de aplicativos" href="#">Conversar sobre um aplicativo</a></div>
+<svg class="art" viewBox="0 0 560 520" role="img" aria-label="Exemplo de aplicativo de agendamentos no celular">
+<circle cx="280" cy="260" r="250" fill="#BCD4FA"/>
+<rect x="160" y="14" width="246" height="492" rx="42" fill="#0A1F5C"/><rect x="173" y="27" width="220" height="466" rx="31" fill="#fff"/><rect x="245" y="38" width="76" height="16" rx="8" fill="#0A1F5C"/>
+<g font-family="Sora,sans-serif" fill="#0A1F5C"><text x="192" y="92" font-weight="800" font-size="20">Agenda de hoje</text><text x="192" y="114" font-size="13">4 atendimentos</text>
+<g id="ag"></g>
+<rect x="192" y="432" width="182" height="44" rx="14" fill="#FF6B1A"/><text x="283" y="459" font-weight="700" font-size="14" text-anchor="middle">Novo horário</text>
+<rect x="12" y="170" width="186" height="76" rx="18" fill="#0A1F5C"/><circle cx="46" cy="208" r="17" fill="#FF6B1A"/><path d="M39 208l5 6 10-11" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="74" y="203" fill="#fff" font-weight="700" font-size="14">Confirmado</text><text x="74" y="222" fill="#fff" font-size="13">Ana, às 10h30</text>
+<rect x="372" y="306" width="176" height="92" rx="18" fill="#fff"/><text x="392" y="335" font-size="13">Pedidos na semana</text><path d="M396 382v-14M420 382v-22M444 382v-17M468 382v-28M492 382v-24" stroke="#2B5CE6" stroke-width="13"/><path d="M516 382v-34" stroke="#FF6B1A" stroke-width="13"/></g></svg>
+</div></section>
+
+<section class="dark" id="videos"><div class="in"><div class="head"><div><h2>Edição de vídeos</h2><p class="lead">Vídeos curtos para anunciar, apresentar um serviço ou manter o seu perfil ativo.</p></div>
+<div><p>Cortes, textos animados, narração e legenda, no formato vertical do Instagram e do WhatsApp. Estes três foram feitos para a nossa própria marca.</p><div class="row" style="margin-top:24px"><a class="btn o zap" data-s="Edição de vídeos" href="#">Pedir um vídeo</a></div></div></div>
+<div class="vids">
+<figure><video controls playsinline preload="none" poster="video/v1.jpg" src="video/v1.mp4" aria-label="Anúncio de serviços"></video><figcaption>Anúncio de serviços, 20 segundos</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="video/v2.jpg" src="video/v2.mp4" aria-label="Chamada para anunciantes"></video><figcaption>Chamada para anunciantes</figcaption></figure>
+<figure><video controls playsinline preload="none" poster="video/v3.jpg" src="video/v3.mp4" aria-label="Apresentação narrada para construtoras"></video><figcaption>Apresentação narrada para construtoras</figcaption></figure>
+</div></div></section>
+
+<section class="blue" id="telas"><div class="in two">
+<svg class="art" viewBox="0 0 560 540" role="img" aria-label="Tela vertical na recepção de um condomínio mostrando um anúncio">
+<rect width="560" height="540" rx="28" fill="#DDEBFF"/><path d="M0 430h560v82a28 28 0 0 1-28 28H28a28 28 0 0 1-28-28z" fill="#B4CCF5"/><path d="M0 422h560v10H0z" fill="#fff"/>
+<rect x="158" y="38" width="226" height="380" rx="12" fill="#0A1F5C" opacity=".16"/><rect x="146" y="28" width="226" height="380" rx="12" fill="#0A1F5C"/><rect x="156" y="38" width="206" height="360" rx="4" fill="#FF6B1A"/>
+<circle cx="259" cy="150" r="70" fill="#fff"/><g fill="#0A1F5C"><ellipse cx="259" cy="168" rx="27" ry="22"/><ellipse cx="226" cy="146" rx="11" ry="15"/><ellipse cx="292" cy="146" rx="11" ry="15"/><ellipse cx="246" cy="123" rx="11" ry="15"/><ellipse cx="272" cy="123" rx="11" ry="15"/></g>
+<g font-family="Sora,sans-serif" fill="#0A1F5C" text-anchor="middle"><text x="259" y="268" font-weight="800" font-size="29">Pet shop</text><text x="259" y="296" font-weight="600" font-size="17">na sua rua</text><rect x="196" y="318" width="126" height="34" rx="17" fill="#0A1F5C"/><text x="259" y="340" fill="#fff" font-weight="700" font-size="13">Banho e tosa</text></g>
+<rect x="156" y="386" width="206" height="12" fill="#0A1F5C" opacity=".35"/><rect x="156" y="386" width="128" height="12" fill="#fff"/>
+<path d="M428 410q-6-90-34-120 42 14 44 74 2-70 44-92-20 34-22 138z" fill="#2B5CE6"/><path d="M438 410q2-80 60-92-34 34-38 92z" fill="#4C7BF3"/><path d="M412 406h66l-10 78h-46z" fill="#fff"/><path d="M466 406h12l-10 78h-14z" fill="#DDEBFF"/>
+<path d="M30 372h92a14 14 0 0 1 14 14v58H16v-58a14 14 0 0 1 14-14z" fill="#0A1F5C"/><path d="M8 432h136v44H8z" fill="#16307D"/><path d="M20 476h10v18H20zM122 476h10v18h-10z" fill="#0A1F5C"/></svg>
+<div><h2>Gestão de telas</h2><p class="lead">Telas digitais em condomínios, recepções e empresas, com o conteúdo atualizado pela internet. É a nossa frente EDO Displays.</p>
+<ul class="ok"><li><strong>Para o condomínio:</strong> avisos e comunicados na tela, sem custo para o prédio</li><li><strong>Para o anunciante:</strong> 10 segundos só seus, para quem mora ou passa por ali</li><li><strong>Para a empresa:</strong> TV corporativa com programação cuidada por nós</li></ul>
+<a class="btn w zap" data-s="Gestão de telas" href="#">Falar sobre telas</a></div>
+</div></section>
+
+<section class="mq" id="maquetes"><img src="img/predio.jpg" alt="Maquete 3D de um prédio residencial fictício de oito andares">
+<div class="over"><div class="in"><div class="card"><h2>Maquetes 3D interativas</h2><p class="lead">O comprador gira o prédio, escolhe o apartamento e anda por dentro, antes da obra. Um link que abre no celular, do nosso EDO Studio 3D.</p>
+<div class="row"><button class="btn" id="abrir" type="button">Explorar a maquete</button><a class="btn w zap" data-s="Maquete 3D" href="#">Pedir a do meu projeto</a></div></div></div></div><span class="tag">Projeto fictício</span></section>
+<div class="tri"><figure><img loading="lazy" src="img/andar.jpg" alt="Andar aberto mostrando os apartamentos"><figcaption><h3>Andar por andar</h3><p>Construtoras mostram cada unidade e sua posição no prédio.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/apto.jpg" alt="Apartamento mobiliado visto de cima"><figcaption><h3>A planta que todos entendem</h3><p>Corretores enviam o apartamento mobiliado, com a área de cada cômodo.</p></figcaption></figure>
+<figure><img loading="lazy" src="img/sala.jpg" alt="Sala do apartamento vista por dentro"><figcaption><h3>Por dentro, na hora certa</h3><p>O comprador caminha pela sala e vê o sol em cada horário.</p></figcaption></figure></div>
+
+<section class="light" id="sob-medida"><div class="in two"><div><h2>Precisa de algo que não está aqui?</h2><p class="lead">Conte o problema. Se for algo que a tecnologia resolve, montamos um serviço personalizado, juntando o que for preciso.</p>
+<div class="row" style="margin-top:30px"><a class="btn zap" data-s="Serviço personalizado" href="#">Contar o que preciso</a></div></div>
+<svg class="art" viewBox="0 0 560 330" role="img" aria-label="Conversa em que um cliente descreve sua necessidade e recebe uma proposta"><g font-family="Sora,sans-serif" font-size="17" font-weight="600">
+<path d="M170 0h362a28 28 0 0 1 28 28v78a28 28 0 0 1-28 28H170a28 28 0 0 1-28-28V28a28 28 0 0 1 28-28z" fill="#fff"/><text x="174" y="47" fill="#0A1F5C">Quero um vídeo do meu salão</text><text x="174" y="74" fill="#0A1F5C">na tela da recepção e um jeito</text><text x="174" y="101" fill="#0A1F5C">de o cliente marcar horário.</text>
+<path d="M118 160h334a28 28 0 0 1 28 28v106a28 28 0 0 1-28 28H118a28 28 0 0 1-28-28V188a28 28 0 0 1 28-28z" fill="#0A1F5C"/><text x="122" y="204" fill="#fff">Dá para juntar os três:</text>
+<g font-size="15"><rect x="122" y="224" width="92" height="40" rx="12" fill="#FF6B1A"/><text x="168" y="250" text-anchor="middle" fill="#0A1F5C">Vídeo</text><rect x="224" y="224" width="80" height="40" rx="12" fill="#fff"/><text x="264" y="250" text-anchor="middle" fill="#0A1F5C">Tela</text><rect x="314" y="224" width="132" height="40" rx="12" fill="#DDEBFF"/><text x="380" y="250" text-anchor="middle" fill="#0A1F5C">Aplicativo</text></g><text x="122" y="298" fill="#fff">Posso enviar a proposta?</text>
+<g transform="translate(0 252) scale(.24)"><path d="M150 40v40" stroke="#0A1F5C" stroke-width="16"/><circle cx="150" cy="26" r="26" fill="#FF6B1A"/><path d="M20 150v80M280 150v80" stroke="#FF6B1A" stroke-width="40" stroke-linecap="round"/><rect x="18" y="72" width="264" height="228" rx="74" fill="#0A1F5C"/><rect x="48" y="102" width="204" height="168" rx="50" fill="#fff"/><rect x="92" y="142" width="30" height="50" rx="15" fill="#0A1F5C"/><path d="M176 174Q194 150 212 174M118 218Q150 250 182 218" fill="none" stroke="#0A1F5C" stroke-width="15" stroke-linecap="round"/></g></g></svg></div></section>
+
+<section id="como-funciona"><div class="in"><h2>Do primeiro contato à entrega</h2>
+<ol class="steps"><li><h3>Conversa</h3><p>Você explica a ideia pelo WhatsApp, com fotos, plantas ou exemplos.</p></li><li><h3>Proposta</h3><p>Você recebe o que será feito, o prazo e o valor, por escrito.</p></li><li><h3>Produção</h3><p>Você vê uma prévia e pede ajustes antes da versão final.</p></li><li><h3>Entrega</h3><p>Você recebe o arquivo ou o link pronto para usar.</p></li></ol>
+<div style="margin-top:clamp(56px,7vw,96px)" class="two" id="duvidas"><h2 style="align-self:start">Dúvidas comuns</h2><div>
+<details open><summary>O atendimento é presencial?</summary><p>O atendimento é on-line. Quando o serviço envolve um imóvel, combinamos a visita ao local.</p></details>
+<details><summary>Quanto custa?</summary><p>Depende do serviço e do tamanho do projeto. O orçamento sai depois da primeira conversa, sem compromisso.</p></details>
+<details><summary>O que preciso enviar para uma maquete 3D?</summary><p>A planta do imóvel com medidas e, se houver, imagens da fachada e referências de acabamento.</p></details>
+<details><summary>Já tenho vídeos gravados. Vocês editam?</summary><p>Sim. Envie o material pelo WhatsApp e conte onde o vídeo será publicado.</p></details></div></div></div></section>
+
+<section class="dark" id="contato"><div class="in two"><div><h2>Do que o seu negócio precisa hoje?</h2><p class="lead">Preencha e envie. A mensagem abre pronta no seu WhatsApp.</p>
+<div class="row" style="margin-top:28px"><a href="https://www.instagram.com/edosolutions/" style="font-weight:700;padding:12px 0;text-underline-offset:6px">@edosolutions no Instagram</a></div></div>
+<form id="f"><label>Seu nome<input id="nome" autocomplete="name" required maxlength="60"></label>
+<label>Serviço<select id="servico"><option>Criação de aplicativos</option><option>Edição de vídeos</option><option>Gestão de telas</option><option>Maquete 3D</option><option>Serviço personalizado</option></select></label>
+<label>O que você precisa?<textarea id="msg" required maxlength="600"></textarea></label>
+<a class="btn o" id="enviar" href="#">Continuar no WhatsApp</a><small id="aviso" role="status">Nada é gravado neste site. Você revisa a mensagem antes de enviar.</small></form></div></section>
+</main>
+<footer><div class="in"><div><a class="logo" href="#inicio"><img src="img/logo-escuro.svg" alt="EDO Solutions"></a><span>Recife, Pernambuco</span><a href="https://www.instagram.com/edosolutions/">Instagram</a><a class="zap" href="#">WhatsApp</a><span>© 2027 EDO Solutions</span></div></div></footer>
+
+<dialog id="d" aria-label="Maquete 3D interativa"><div><span>Maquete 3D</span><button class="btn o" id="fechar" type="button" style="min-height:44px">Fechar</button></div></dialog>
+<script>{
+// Número do WhatsApp do site: troque só aqui.
+const ZAP='558198488903';
+const $=i=>document.getElementById(i),link=t=>`https://wa.me/${ZAP}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll('.zap').forEach(a=>{a.href=link(a.dataset.s?`Olá! Vim pelo site e quero falar sobre: ${a.dataset.s}.`:'Olá! Vim pelo site da EDO Solutions.');a.target='_blank';a.rel='noopener'});
+$('ag').innerHTML=[['9h00','Corte','#DDEBFF'],['10h30','Coloração','#FFD9C2'],['14h00','Manicure','#DDEBFF'],['16h15','Escova','#DDEBFF']].map(([h,s,c],i)=>`<rect x="192" y="${130+i*72}" width="182" height="60" rx="14" fill="${c}"/><text x="${i==1?214:206}" y="${156+i*72}" font-weight="700" font-size="15">${h}</text><text x="${i==1?214:206}" y="${176+i*72}" font-size="13">${s}</text>`).join('');
+// Formulário: o botão é um link que sempre leva a mensagem atual.
+const up=()=>{$('enviar').href=link(`Olá! Sou ${$('nome').value.trim()}. Quero falar sobre: ${$('servico').value}.\n\n${$('msg').value.trim()}`)};
+const envia=e=>{up();if(!$('f').reportValidity()){e.preventDefault()}};
+$('enviar').target='_blank';$('enviar').rel='noopener';$('f').addEventListener('input',up);$('f').addEventListener('change',up);up();
+$('enviar').addEventListener('click',envia);$('f').addEventListener('submit',e=>{e.preventDefault();$('enviar').click()});
+// Maquete: carrega só quando a pessoa pede.
+$('abrir').addEventListener('click',()=>{const f=document.createElement('iframe');f.src='maquete/index.html';f.title='Maquete 3D interativa';$('d').append(f);$('d').showModal()});
+$('fechar').addEventListener('click',()=>$('d').close());$('d').addEventListener('close',()=>$('d').querySelector('iframe')?.remove());
+// Um vídeo por vez.
+const vs=[...document.querySelectorAll('video')];vs.forEach(v=>v.addEventListener('play',()=>vs.forEach(o=>o!==v&&o.pause())));
+}</script>
+</body></html>
